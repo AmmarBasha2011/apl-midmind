@@ -1,20 +1,20 @@
 {
-  "name": "midmind",
-  "package": "midmind",
-  "version": "1.0.0",
-  "title": "مكتبة midmind — مكتبة midmind للغة APL للغة APL",
-  "description": "مكتبة midmind للغة APL. كلمات عربية للغة APL تلف حزمة midmind.",
-  "entry": "midmind_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "midmind"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "midmind"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-midmind"
+ "name": "midmind",
+ "package": "midmind",
+ "version": "1.0.0",
+ "title": "مكتبة midmind للغة APL",
+ "description": "مكتبة midmind للغة APL. كلمات عربية للغة APL تلف حزمة midmind.",
+ "entry": "midmind_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "midmind"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "midmind"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-midmind"
 }
