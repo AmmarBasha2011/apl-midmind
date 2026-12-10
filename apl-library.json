@@ -3,7 +3,7 @@
  "package": "midmind",
  "version": "1.0.0",
  "title": "مكتبة midmind للغة APL",
- "description": "مكتبة midmind للغة APL. كلمات عربية للغة APL تلف حزمة midmind.",
+ "description": "بناء التوجيهات النصية للنماذج بأسماء عربية: تحديد المهمة وتجميع التوجيه.",
  "entry": "midmind_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
